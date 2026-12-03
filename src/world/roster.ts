@@ -58,7 +58,7 @@ export const ROSTER: Record<string, Seat> = {
   "kimi/previous": { name: "Kimi K2.6", short: "K2.6", source: "hand", checked: "2026-09-23" },
   "kimi/coder": { name: "Kimi K2.7 Code", short: "K2.7 Code", id: "moonshotai/kimi-k2.7-code", source: "openrouter", checked: "2026-09-22" },
   "zai/prime": { name: "GLM 5.3 Prime", short: "GLM 5.3 Prime", id: "z-ai/glm-5.3-prime", source: "openrouter", checked: "2026-09-25" },
-  "zai/main": { name: "GLM 5.3", short: "GLM 5.3", id: "z-ai/glm-5.3", source: "openrouter", checked: "2026-09-25" },
+  "zai/main": { name: "GLM 5.4", short: "GLM 5.4", id: "z-ai/glm-5.4", source: "openrouter", checked: "2026-12-03" },
   "zai/flash": { name: "GLM 5.3 Flash", short: "GLM 5.3 Flash", id: "z-ai/glm-5.3-flash", source: "openrouter", checked: "2026-09-25" },
   "bytedance/flagship": { name: "Seed 2.1 Turbo", short: "Seed 2.1 Turbo", id: "bytedance-seed/seed-2-1-turbo", source: "openrouter", checked: "2026-09-25" },
   "bytedance/code": { name: "Seed-2.0-Code", short: "Seed-2.0-Code", id: "bytedance-seed/seed-2.0-code", source: "openrouter", checked: "2026-09-25" },
