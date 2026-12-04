@@ -119,7 +119,7 @@ export const ROSTER: Record<string, Seat> = {
   "sarvam/sarvam": { name: "Sarvam-M", short: "Sarvam-M", source: "hand", checked: "2026-09-25" },
   "sarvam/translate": { name: "Sarvam-Translate", short: "Translate", source: "hand", checked: "2026-09-25" },
   "sarvam/bulbul": { name: "Bulbul", short: "Bulbul", source: "hand", checked: "2026-09-25" },
-  "minimax/m3": { name: "MiniMax M3", short: "M3", id: "minimax/minimax-m3", source: "openrouter", checked: "2026-09-25" },
+  "minimax/m3": { name: "MiniMax M4", short: "M4", id: "minimax/minimax-m4", source: "openrouter", checked: "2026-12-04" },
   "minimax/her": { name: "MiniMax M2-her", short: "M2-her", id: "minimax/minimax-m2-her", source: "openrouter", checked: "2026-09-25" },
   "minimax/hailuo": { name: "Hailuo", short: "Hailuo", source: "hand", checked: "2026-09-25" },
   "stepfun/flash": { name: "Step 3.7 Flash", short: "Step 3.7 Flash", id: "stepfun/step-3.7-flash", source: "openrouter", checked: "2026-09-25" },
