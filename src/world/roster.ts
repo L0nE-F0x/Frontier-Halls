@@ -110,7 +110,7 @@ export const ROSTER: Record<string, Seat> = {
   "xai/voice": { name: "Grok Voice", short: "Voice", source: "hand", checked: "2026-09-23" },
   "xai/imagine": { name: "Grok Imagine", short: "Imagine", source: "hand", checked: "2026-09-23" },
   "meta/flagship": { name: "Muse Spark 1.3", short: "Spark 1.3", id: "meta/muse-spark-1.3", source: "openrouter", checked: "2026-09-22" },
-  "meta/small": { name: "Muse Glimmer 30B", short: "Glimmer 30B", id: "meta/muse-glimmer-30b", source: "openrouter", checked: "2026-09-22" },
+  "meta/small": { name: "Muse Glimmer 1.5", short: "Glimmer 1.5", id: "meta/muse-glimmer-1.5", source: "openrouter", checked: "2026-12-19" },
   "meta/open": { name: "Llama 4 Maverick", short: "Llama 4", id: "meta-llama/llama-4-maverick", source: "openrouter", checked: "2026-09-22" },
   "nvidia/ultra": { name: "Nemotron 3 Ultra", short: "Ultra", id: "nvidia/nemotron-3-ultra-550b-a55b", source: "openrouter", checked: "2026-09-25" },
   "nvidia/super": { name: "Nemotron 3.5 Super VL", short: "Super VL", id: "nvidia/nemotron-3.5-super-vl", source: "openrouter", checked: "2026-10-15" },
